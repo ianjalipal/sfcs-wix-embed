@@ -46,7 +46,7 @@ def build():
     c = d['contact']
     o = []
     o.append('<h1>No classroom film school: School of Film and Cinema Studies (SFCS), Indore and Ahmedabad</h1>')
-    o.append("<p>India's only all-practical film school. Learn on real sets with professional equipment from your first day, in Indore and Ahmedabad. Admissions %s.</p>" % E(d['session']))
+    o.append("<p>An all-practical film school. Learn on real sets with professional equipment from your first day, in Indore and Ahmedabad. Admissions %s.</p>" % E(d['session']))
     if d['announcement'].get('show') and d['announcement'].get('text'):
         o.append('<p>%s</p>' % E(d['announcement']['text']))
     o.append('<nav><a href="%s">Apply now</a></nav>' % E(d['apply_url']))
