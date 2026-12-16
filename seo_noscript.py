@@ -63,7 +63,7 @@ def build():
 
     # Courses and fees
     o.append('<h2>Courses and fees %s</h2>' % E(d['session']))
-    o.append('<p>Foundation is three practical months with a batch short film. Intense is three months of deeper, one-to-one training plus three months of placement.</p><ul>')
+    o.append('<p>Foundation is three practical months with a batch short film. Intense is three months of deeper, one-to-one training plus three months of placement. All fees include GST.</p><ul>')
     for k in d['courses']:
         o.append('<li><strong>%s</strong>: %s Foundation %s; Intense %s.</li>' % (E(k['name']), E(k['description']), E(k['foundation_fmt']), E(k['intense_fmt'])))
     o.append('</ul>')
